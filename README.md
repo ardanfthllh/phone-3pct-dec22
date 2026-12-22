@@ -8,7 +8,7 @@ A one-line entry (max 140 characters) spoken by a phone at 3% battery, written f
 ![make.fun rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/ardanfthllh/phone-3pct-dec22/rank.svg)
 ![make.fun reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/ardanfthllh/phone-3pct-dec22/reward.svg)
 
-Contest: https://make.fun/c/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b
+Contest: https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b
 
 ## Run
 
